@@ -466,12 +466,12 @@ Add your actual GitHub repository URL after creating or publishing the
 repository.
 
 **Repository:**
-`https://github.com/RoopRC/Smart-Expense-Tracker-with-AI.git`
+https://github.com/RoopRC/Smart-Expense-Tracker-with-AI.git
 
 
 ## 9. YouTube Project Demo
 
-**Project Demo Video:** `https://youtu.be/_8kJshJqovI`
+**Project Demo Video:** https://youtu.be/_8kJshJqovI
 
 > demo. A walkthrough should ideally show registration/login, dashboard,
 > transactions, budgets, reports, and the AI Expense Assistant.
