@@ -1,0 +1,462 @@
+
+/* =========================================
+   EXPENSE TRACKER - PREMIUM SAAS DESIGN
+   ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #111936;
+    --navy-light: #1b2850;
+    --purple: #673de6;
+    --purple-light: #8057f5;
+    --blue: #2878ee;
+    --green: #10b981;
+    --red: #f15b78;
+    --orange: #f59e0b;
+    --text: #182344;
+    --muted: #77839e;
+    --background: #f5f6ff;
+    --white: #ffffff;
+    --border: #e9eafa;
+    --shadow: 0 5px 20px rgba(34, 45, 95, 0.07);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    display: flex;
+    min-height: 100vh;
+    font-size: 14px;
+}
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    background: linear-gradient(180deg, #111936 0%, #17234b 100%);
+    padding: 30px 17px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: white;
+    z-index: 100;
+    overflow-y: auto;
+    box-shadow: 5px 0 25px rgba(15, 23, 55, 0.08);
+}
+
+.sidebar h2 {
+    margin: 0 0 42px;
+    padding: 0 12px;
+    text-align: left;
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    color: #c8d0e7;
+    text-decoration: none;
+    padding: 15px 17px;
+    margin: 9px 0;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, 0.10);
+    color: white;
+    transform: translateX(3px);
+}
+
+.sidebar a:focus,
+.sidebar a.active {
+    background: linear-gradient(110deg, #7144f5, #4931bd);
+    color: white;
+    box-shadow: 0 5px 15px rgba(103, 61, 230, 0.3);
+}
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+
+.main-content {
+    margin-left: 255px;
+    padding: 30px;
+    width: calc(100% - 255px);
+    min-height: 100vh;
+    max-width: 1800px;
+}
+
+.header {
+    margin-bottom: 27px;
+    padding: 28px 32px;
+    border-radius: 18px;
+    color: white;
+    background:
+        radial-gradient(circle at 85% 10%, rgba(161, 110, 255, 0.7), transparent 35%),
+        linear-gradient(115deg, #123d82, #235ed5 55%, #7545df);
+    box-shadow: 0 8px 24px rgba(55, 91, 190, 0.18);
+}
+
+.header h1 {
+    color: white;
+    margin-bottom: 9px;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.header p {
+    color: #e1eaff;
+    font-size: 14px;
+}
+
+/* =========================================
+   SUMMARY CARDS
+   ========================================= */
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 27px;
+}
+
+.summary-card {
+    position: relative;
+    padding: 23px;
+    border: 1px solid transparent;
+    border-radius: 17px;
+    background: white;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(34, 45, 95, 0.12);
+}
+
+.summary-card h3 {
+    color: #65728f;
+    margin-bottom: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.summary-card h2 {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.income {
+    background: linear-gradient(135deg, #e0fff3, #c8f6e8);
+    border-color: #c5f0df;
+}
+
+.expense {
+    background: linear-gradient(135deg, #fff0f3, #ffe0e8);
+    border-color: #fbd7e1;
+}
+
+.balance {
+    background: linear-gradient(135deg, #eeeaff, #e3dcff);
+    border-color: #ded5ff;
+}
+
+.monthly {
+    background: linear-gradient(135deg, #fff5e6, #ffebce);
+    border-color: #f9e5c6;
+}
+
+.income h2 {
+    color: #07976d;
+}
+
+.expense h2 {
+    color: #e64b70;
+}
+
+.balance h2 {
+    color: #6040d6;
+}
+
+.monthly h2 {
+    color: #db8b19;
+}
+
+/* =========================================
+   ACTIONS
+   ========================================= */
+
+.actions {
+    margin-top: 28px;
+    padding: 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+.actions h2 {
+    color: var(--text);
+    margin-bottom: 20px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 21px;
+    background: linear-gradient(110deg, #7144f5, #5136d0);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 0 10px 5px 0;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 5px 13px rgba(103, 61, 230, 0.2);
+    transition: all 0.25s ease;
+}
+
+.actions a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(103, 61, 230, 0.3);
+}
+
+/* =========================================
+   TRANSACTIONS
+   ========================================= */
+
+.transaction-section {
+    margin-top: 28px;
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    overflow-x: auto;
+    box-shadow: var(--shadow);
+}
+
+.transaction-section h2 {
+    color: var(--text);
+    margin-bottom: 22px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: white;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 15px 13px;
+    text-align: left;
+    border-bottom: 1px solid #edf0f7;
+    font-size: 13px;
+}
+
+th {
+    background: #f2f3fc;
+    color: #596784;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.35px;
+}
+
+th:first-child {
+    border-radius: 9px 0 0 9px;
+}
+
+th:last-child {
+    border-radius: 0 9px 9px 0;
+}
+
+td {
+    color: #394764;
+    font-weight: 500;
+}
+
+tbody tr {
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f7f7ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   COMMON FORMS AND BUTTONS
+   ========================================= */
+
+button,
+input,
+select,
+textarea {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+button {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    filter: brightness(1.05);
+}
+
+input,
+select,
+textarea {
+    padding: 12px 14px;
+    border: 1px solid #dfe3f0;
+    border-radius: 9px;
+    background: white;
+    color: var(--text);
+    font-size: 13px;
+    outline: none;
+    transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(103, 61, 230, 0.10);
+}
+
+button[type="submit"] {
+    background: linear-gradient(110deg, #7144f5, #5136d0);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =========================================
+   COMMON PAGE CARDS
+   ========================================= */
+
+.card,
+.budget-card,
+.form-container,
+.content-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f1fa;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c7c4e6;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9587d4;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1100px) {
+    .summary-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .main-content {
+        padding: 23px;
+    }
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 76px;
+        padding: 20px 8px;
+    }
+
+    .sidebar h2 {
+        font-size: 0;
+        text-align: center;
+        padding: 0;
+    }
+
+    .sidebar a {
+        justify-content: center;
+        padding: 13px 5px;
+        font-size: 0;
+    }
+
+    .main-content {
+        margin-left: 76px;
+        width: calc(100% - 76px);
+        padding: 15px;
+    }
+
+    .header {
+        padding: 22px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+
+    .actions,
+    .transaction-section {
+        padding: 18px;
+    }
+}
