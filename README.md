@@ -471,7 +471,7 @@ https://github.com/RoopRC/Smart-Expense-Tracker-with-AI.git
 
 ## 9. YouTube Project Demo
 
-**Project Demo Video:** https://youtu.be/_8kJshJqovI
+**Project Demo Video:** https://youtu.be/9g9tA5tn794
 
 > demo. A walkthrough should ideally show registration/login, dashboard,
 > transactions, budgets, reports, and the AI Expense Assistant.
