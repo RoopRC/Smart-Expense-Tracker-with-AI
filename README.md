@@ -466,7 +466,7 @@ Add your actual GitHub repository URL after creating or publishing the
 repository.
 
 **Repository:**
-`https://github.com/YOUR-USERNAME/Smart-Expense-Tracker-with-AI`
+`https://github.com/RoopRC/Smart-Expense-Tracker-with-AI.git`
 
 > Replace `YOUR-USERNAME` with your GitHub username.
 
