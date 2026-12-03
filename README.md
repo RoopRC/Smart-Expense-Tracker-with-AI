@@ -468,16 +468,11 @@ repository.
 **Repository:**
 `https://github.com/RoopRC/Smart-Expense-Tracker-with-AI.git`
 
-> Replace `YOUR-USERNAME` with your GitHub username.
 
 ## 9. YouTube Project Demo
 
-Upload a screen-recorded demonstration of your application to YouTube
-and paste the video link below.
+**Project Demo Video:** `https://youtu.be/_8kJshJqovI`
 
-**Project Demo Video:** `https://www.youtube.com/watch?v=YOUR-VIDEO-ID`
-
-> Replace `YOUR-VIDEO-ID` with the ID from your own YouTube project
 > demo. A walkthrough should ideally show registration/login, dashboard,
 > transactions, budgets, reports, and the AI Expense Assistant.
 
